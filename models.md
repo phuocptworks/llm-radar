@@ -1,7 +1,5 @@
 # Active LLM Models Watchlist
 
-Last synced: 2026-12-04
-
 Use this list to radar relevant LLM releases, Artificial Analysis (Intelligence Index v5, Strategy & Ops) shifts, API price changes, and model deprecations/alias removals across all active tiers (not only top-5 flagships).
 
 ## Tier 1 - Light (formatting, quick read-only checks, summaries)
