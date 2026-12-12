@@ -21,3 +21,4 @@ Use this list to radar relevant LLM releases, Artificial Analysis (Intelligence 
 - New models or variants from OpenAI, Anthropic, or Google in any of the tiers above.
 - Significant Artificial Analysis II v5, Strategy & Ops, or Coding Agent Index v2.1 jumps/regressions, or major API price drops beating a current tier model.
 - Deprecations, retirements, or model ID/alias changes affecting any listed model.
+- Runtime focus: Desktop apps only (Claude Desktop, Codex Desktop, Antigravity Desktop) — ignore CLI-only releases.
