@@ -9,12 +9,12 @@ Use this list to radar relevant LLM releases, Artificial Analysis (Intelligence 
 
 ## Tier 2 - Workhorse (coding, planning, multi-file fixes, review)
 - **OpenAI / Codex:** `gpt-6.1-sol` medium | `gpt-6.2-sol` medium | `gpt-6.1-sol` medium, high | `gpt-6.1-sol` high, `gpt-6.2-astra` high
-- **Anthropic / Claude:** Sonnet 5.5 high | Sonnet 5.5 high, Opus 5.5 high
+- **Anthropic / Claude:** Sonnet 5.6 high | Sonnet 5.6 high, Opus 5.6 high
 - **Google / Gemini:** `gemini-helium-high`, `gemini-4-neon-medium` | `gemini-4-neon-medium` | `gemini-4-neon-medium`, high
 
 ## Tier 3 - Heavy (architecture, ambiguous requirements, high-risk)
 - **OpenAI / Codex:** `gpt-6.2-astra` high
-- **Anthropic / Claude:** Opus 5.5 high
+- **Anthropic / Claude:** Opus 5.6 high
 - **Google / Gemini:** `gemini-4-neon-high`
 
 ## What to flag
