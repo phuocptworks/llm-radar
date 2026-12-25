@@ -5,12 +5,12 @@ Use this list to radar relevant LLM releases, Artificial Analysis (Intelligence 
 ## Tier 1 - Light (formatting, quick read-only checks, summaries)
 - **OpenAI / Codex:** `gpt-6-luna` medium | `gpt-6.1-terra` medium
 - **Anthropic / Claude:** Haiku 5.5 medium | Haiku 5.5 high
-- **Google / Gemini:** `gemini-helium-low` | `gemini-helium-medium`
+- **Google / Gemini:** `gemini-helium-low` | `gemini-helium-medium` | `gemini-helium-high`
 
 ## Tier 2 - Workhorse (coding, planning, multi-file fixes, review)
 - **OpenAI / Codex:** `gpt-6.1-sol` medium | `gpt-6.2-sol` medium | `gpt-6.1-sol` medium, high | `gpt-6.1-sol` high, `gpt-6.2-astra` high
 - **Anthropic / Claude:** Sonnet 5.6 high | Sonnet 5.6 high, Opus 5.6 high
-- **Google / Gemini:** `gemini-helium-high`, `gemini-4-neon-medium` | `gemini-4-neon-medium` | `gemini-4-neon-medium`, high
+- **Google / Gemini:** `gemini-4-neon-medium` | `gemini-4-neon-medium`, high
 
 ## Tier 3 - Heavy (architecture, ambiguous requirements, high-risk)
 - **OpenAI / Codex:** `gpt-6.3-astra` medium, `gpt-6.2-astra` high
