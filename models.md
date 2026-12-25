@@ -13,7 +13,7 @@ Use this list to radar relevant LLM releases, Artificial Analysis (Intelligence 
 - **Google / Gemini:** `gemini-helium-high`, `gemini-4-neon-medium` | `gemini-4-neon-medium` | `gemini-4-neon-medium`, high
 
 ## Tier 3 - Heavy (architecture, ambiguous requirements, high-risk)
-- **OpenAI / Codex:** `gpt-6.2-astra` high
+- **OpenAI / Codex:** `gpt-6.3-astra` medium, `gpt-6.2-astra` high
 - **Anthropic / Claude:** Opus 5.6 high
 - **Google / Gemini:** `gemini-4-neon-high`
 
